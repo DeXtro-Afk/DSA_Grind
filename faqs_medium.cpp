@@ -206,3 +206,53 @@ using namespace std;
 //         }
 //     }
 // }
+
+// Print the matrix in spiral manner
+//--->optimal (there is no bruter or better its a implementation based question)
+// int main()
+// {
+//     vector<vector<int>> mat = {
+//         {12, 5, 8, 21},
+//         {7, 15, 3, 10},
+//         {9, 4, 18, 6},
+//         {11, 20, 2, 14}};
+//     int n = mat.size();
+//     int m = mat[0].size();
+//     int left = 0, right = m - 1;
+//     int top = 0, bottom = n - 1;
+//     vector<int> ans;
+//     while (top <= bottom && left <= right)
+//     {
+//         for (int i = left; i <= right; i++)
+//         {
+//             ans.push_back(mat[top][i]);
+//         }
+//         top++;
+//         for (int i = top; i <= bottom; i++)
+//         {
+//             ans.push_back(mat[i][right]);
+//         }
+//         right--;
+//         if (top <= bottom)
+//         {
+//             for (int i = right; i >= left; i--)
+//             {
+//                 ans.push_back(mat[bottom][i]);
+//             }
+//             bottom--;
+//         }
+//         if (left <= right)
+//         {
+//             for (int i = bottom; i >= top; i--)
+//             {
+//                 ans.push_back(mat[i][left]);
+//             }
+//             left++;
+//         }
+//     }
+//     for (int i = 0; i < ans.size(); i++)
+//     {
+//         cout << ans[i] << " ";
+//     }
+// }
+
